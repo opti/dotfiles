@@ -11,7 +11,7 @@ set -gx CLAUDE_CODE_TMUX_TRUECOLOR 1
 mise activate fish --shims | source
 
 function fish
-  source ~/.config/fish/config.fish
+  exec command fish $argv
 end
 
 alias be="bundle exec"
